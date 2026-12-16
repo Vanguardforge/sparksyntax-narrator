@@ -1,0 +1,74 @@
+{
+  "it": {
+    "path": "it/it_IT/paola/medium/it_IT-paola-medium.onnx",
+    "bytes": 63221984,
+    "hash": "f9b8658aa8c01f8280aa88488f6e7643a639b6225a81514c40440a01f6364a20",
+    "voice": "it",
+    "rate": 22050,
+    "inference": {
+      "noise_scale": 0.5,
+      "length_scale": 1,
+      "noise_w": 0.333
+    }
+  },
+  "es": {
+    "path": "es/es_ES/davefx/medium/es_ES-davefx-medium.onnx",
+    "bytes": 63221984,
+    "hash": "d2c9224e122321aac3c33343957fff4d0f465226cb74c66b0f520ca3f8c0dd07",
+    "voice": "es",
+    "rate": 22050,
+    "inference": {
+      "noise_scale": 0.5,
+      "length_scale": 1,
+      "noise_w": 0.333
+    }
+  },
+  "fr": {
+    "path": "fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx",
+    "bytes": 63221984,
+    "hash": "b1d946fd68d0347155fa59bce0a018924abbef3c1561181db45ca463d83963ef",
+    "voice": "fr",
+    "rate": 22050,
+    "inference": {
+      "noise_scale": 0.5,
+      "length_scale": 1,
+      "noise_w": 0.333
+    }
+  },
+  "en": {
+    "path": "en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx",
+    "bytes": 63531379,
+    "hash": "6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22",
+    "voice": "en",
+    "rate": 22050,
+    "inference": {
+      "noise_scale": 0.667,
+      "length_scale": 1,
+      "noise_w": 0.333
+    }
+  },
+  "de": {
+    "path": "de/de_DE/thorsten/medium/de_DE-thorsten-medium.onnx",
+    "bytes": 63221984,
+    "hash": "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f",
+    "voice": "de",
+    "rate": 22050,
+    "inference": {
+      "noise_scale": 0.5,
+      "length_scale": 1,
+      "noise_w": 0.333
+    }
+  },
+  "pt": {
+    "path": "pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx",
+    "bytes": 63221984,
+    "hash": "75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc",
+    "voice": "pt-br",
+    "rate": 22050,
+    "inference": {
+      "noise_scale": 0.5,
+      "length_scale": 1,
+      "noise_w": 0.333
+    }
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SparkSyntax Narrator</title>
+  <link rel="stylesheet" href="panel.css">
+  <script type="module" src="panel.js"></script>
+</head>
+<body>
+  <header>
+    <img src="icons/128.png" width="60" height="60" alt="">
+    <div><h1>Spark<span>Syntax</span></h1><p>Narrator</p></div>
+  </header>
+  <main>
+    <section id="setup" hidden>
+      <div class="welcome">
+        <h2>What language are you learning?</h2>
+        <p id="intro">Pick a language and we’ll find a voice for you.</p>
+      </div>
+      <div id="choices" role="group" aria-label="Learning language"></div>
+      <div id="setupAction" hidden>
+        <p id="info" aria-live="polite"></p>
+        <button class="primary" id="start">Continue</button>
+        <button id="skip">Continue without audio</button>
+      </div>
+    </section>
+    <section id="reader" hidden>
+      <div class="pair">
+        <label>From<select id="from"><option value="auto">Detect</option></select></label>
+        <span aria-hidden="true">→</span>
+        <label>Learning<select id="to"></select></label>
+      </div>
+      <section class="source">
+        <div class="row"><label for="input">Original</label><button id="clear">Clear</button></div>
+        <textarea rows="4" id="input" dir="auto" spellcheck="false" placeholder="Select text on a page, right-click and choose “Narrate with SparkSyntax”. Or paste a passage here."></textarea>
+      </section>
+      <section class="output">
+        <h2 id="language"></h2>
+        <p id="translation" dir="auto"></p>
+        <div class="controls">
+          <button id="play" disabled><span aria-hidden="true">▶</span> <span id="playLabel">Narrate</span></button>
+          <button id="stop" disabled>Stop</button>
+        </div>
+      </section>
+      <div id="missing" hidden>
+        <p id="missingText"></p>
+        <button class="primary" id="download"></button>
+      </div>
+    </section>
+    <div id="progress" hidden>
+      <progress max="100" value="0" aria-label="Voice download"></progress>
+      <button id="cancel">Cancel</button>
+    </div>
+    <p role="status" id="status"></p>
+    <div id="settings" hidden>
+      <label for="rate" class="row">Reading speed <output id="speed" for="rate"></output></label>
+      <input type="range" id="rate" min="0.5" max="1.5" step="0.05" value="0.9">
+      <details>
+        <summary>Voice settings</summary>
+        <label id="voiceLabel">Voice<select id="voice"></select></label>
+        <button id="sample">▶ Hear a sample</button>
+        <button id="remove" hidden>Remove downloaded voice</button>
+        <p id="guide"></p>
+        <a href="ms-settings:speech" id="windows" hidden>Open Windows speech settings ↗</a>
+        <button id="check">Check installed voices</button>
+      </details>
+    </div>
+    <footer>
+      Translation and speech run on your device.<br>
+      <a href="https://github.com/Vanguardforge/sparksyntax-narrator/blob/main/PRIVACY.md" target="_blank" rel="noreferrer">Privacy</a>
+      · <a href="https://github.com/Vanguardforge/sparksyntax-narrator/releases/tag/v0.2.1" target="_blank" rel="noreferrer">Source &amp; GPLv3</a>
+    </footer>
+  </main>
+</body>
+</html>

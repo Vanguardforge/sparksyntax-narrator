@@ -1,0 +1,23 @@
+{
+  "name": "sparksyntax-narrator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test extension/narration.test.mjs tools/voices.test.mjs",
+    "package": "node build.mjs --zip"
+  },
+  "dependencies": {
+    "espeak-phonemizer": "0.1.1",
+    "onnxruntime-web": "1.22.0"
+  },
+  "version": "0.2.1",
+  "devDependencies": {
+    "fflate": "0.8.2"
+  },
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vanguardforge/sparksyntax-narrator.git"
+  }
+}
