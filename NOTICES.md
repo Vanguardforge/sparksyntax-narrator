@@ -1,12 +1,12 @@
-# SparkSyntax Narrator 0.2.1
+# SparkSyntax Narrator 0.2.2
 
 Copyright © 2026 VanguardForge. This program is free software. You may redistribute or modify it under the GNU General Public License version 3. It is distributed without warranty. See LICENSE in the repository or vendor/LICENSE.txt in the extension.
 
-The [versioned release](https://github.com/Vanguardforge/sparksyntax-narrator/releases/tag/v0.2.1) includes the extension source, build instructions, lockfile and matching eSpeak source archives. Download the source at no charge. All third-party components retain their respective licenses.
+The [versioned release](https://github.com/Vanguardforge/sparksyntax-narrator/releases/tag/v0.2.2) includes the extension source, build instructions, lockfile and matching eSpeak source archives. Download the source at no charge. All third-party components retain their respective licenses.
 
 ## Speech runtime
 
-- [espeak-phonemizer 0.1.1](https://github.com/bernardoviotti/espeak-phonemizer/tree/5f496068c24c3c9083605e7a827746d354e9dd18) and [eSpeak NG](https://github.com/espeak-ng/espeak-ng/tree/724808c5a83f9ef95fdd0db886ba7ba537ff224a) including ucd-tools, GPLv3. Their license and notices are included under vendor/espeak-phonemizer. Unpack the matching eSpeak NG sources inside the phonemizer's vendor/espeak-ng directory. Follow the upstream BUILDING.md with Node, Python, Emscripten and the native build tools. Run npm run build in the phonemizer source directory. The extension uses the unmodified npm runtime files and only the dictionaries required by its six voices.
+- [espeak-phonemizer 0.1.1](https://github.com/bernardoviotti/espeak-phonemizer/tree/5f496068c24c3c9083605e7a827746d354e9dd18) and [eSpeak NG](https://github.com/espeak-ng/espeak-ng/tree/724808c5a83f9ef95fdd0db886ba7ba537ff224a) including ucd-tools, GPLv3. Their license and notices are included under vendor/espeak-phonemizer. Unpack the matching eSpeak NG sources inside the phonemizer's vendor/espeak-ng directory. Follow the upstream BUILDING.md with Node, Python, Emscripten and the native build tools. Run npm run build in the phonemizer source directory. The extension uses the npm runtime files with a December 16, 2026 modification to the dictionary index filename and its reference in src/espeak.mjs for Chrome Web Store packaging and only the dictionaries required by its six voices.
 - [ONNX Runtime Web 1.22.0](https://github.com/microsoft/onnxruntime/tree/v1.22.0) © Microsoft Corporation, MIT. See vendor/onnxruntime-web/LICENSE in the extension and [upstream third-party notices](https://github.com/microsoft/onnxruntime/blob/v1.22.0/ThirdPartyNotices.txt).
 
 ## Optional voice files

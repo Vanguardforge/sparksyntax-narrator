@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "minimum_chrome_version": "138",
   "name": "SparkSyntax Narrator",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Select text, translate it on your device and listen in one of six languages. No account needed.",
   "permissions": ["contextMenus", "sidePanel", "tts"],
   "content_security_policy": {

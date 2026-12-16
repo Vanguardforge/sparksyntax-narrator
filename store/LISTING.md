@@ -17,7 +17,7 @@ Translation and speech run on your device. No account, reading history or subscr
 
 Requires desktop Chrome 138 or later with built-in translation available for your language pair. Chrome may need to download language files and may ask you to click Narrate on first use. Optional voices are downloaded from Hugging Face (about 63–64 MB per language). Once the required files are available, you can translate and listen offline. Machine translations may contain errors.
 
-Source and license (GPLv3) https://github.com/Vanguardforge/sparksyntax-narrator/releases/tag/v0.2.1
+Source and license (GPLv3) https://github.com/Vanguardforge/sparksyntax-narrator/releases/tag/v0.2.2
 
 ## Links
 

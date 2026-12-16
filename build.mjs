@@ -34,9 +34,20 @@ await vendor('onnxruntime-web', [
 await include('vendor/onnxruntime-web/LICENSE', 'ONNX-LICENSE.txt');
 await vendor('espeak-phonemizer', [
   'LICENSE', 'THIRD_PARTY_NOTICES.md', 'BUILDING.md', 'src/espeak.mjs', 'src/constants.mjs',
-  'dist/wasm/espeak-ng.mjs', 'dist/wasm/espeak-ng.wasm', 'dist/data/manifest.json',
+  'dist/wasm/espeak-ng.mjs', 'dist/wasm/espeak-ng.wasm',
   'dist/data/core.data', 'dist/data/bundle-1.data', 'dist/data/bundle-2.data',
 ]);
+// Chrome Web Store rejects a second manifest.json anywhere in the ZIP.
+await include('vendor/espeak-phonemizer/dist/data/dictionaries.json',
+  'node_modules/espeak-phonemizer/dist/data/manifest.json');
+const loader = join(ext, 'vendor/espeak-phonemizer/src/espeak.mjs');
+const original = await readFile(loader, 'utf8');
+if (!original.includes('/manifest.json')) throw new Error('Check the eSpeak index path.');
+await writeFile(loader, '// Modified 2026-12-16 by VanguardForge: rename the dictionary index.\n' +
+  original.replaceAll('manifest.json', 'dictionaries.json'));
+if (files.filter(file => /(^|\/)manifest\.json$/i.test(file)).length !== 1 || !files.includes('manifest.json')) {
+  throw new Error('The ZIP must contain only the root manifest.json.');
+}
 await include('vendor/NOTICES.md', 'NOTICES.md');
 await include('vendor/LICENSE.txt', 'LICENSE');
 if (process.argv.includes('--zip')) {
