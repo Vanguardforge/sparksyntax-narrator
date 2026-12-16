@@ -1,8 +1,8 @@
-# SparkSyntax Narrator 0.2.2
+# SparkSyntax Narrator 0.2.3
 
 Copyright © 2026 VanguardForge. This program is free software. You may redistribute or modify it under the GNU General Public License version 3. It is distributed without warranty. See LICENSE in the repository or vendor/LICENSE.txt in the extension.
 
-The [versioned release](https://github.com/Vanguardforge/sparksyntax-narrator/releases/tag/v0.2.2) includes the extension source, build instructions, lockfile and matching eSpeak source archives. Download the source at no charge. All third-party components retain their respective licenses.
+Each [versioned release](https://github.com/Vanguardforge/sparksyntax-narrator/releases) includes the extension source, build instructions, lockfile and matching eSpeak source archives. Download the source at no charge. All third-party components retain their respective licenses.
 
 ## Speech runtime
 

@@ -39,8 +39,8 @@ byId('windows').hidden = !isWindows;
 
 function showIntro() {
   byId('intro').textContent = input.value
-    ? 'We’ll read your selection in the language you choose.'
-    : 'Pick a language and we’ll find a voice for you.';
+    ? 'Hi, I’m Ember! I’ll read your selection in the language you choose.'
+    : 'Hi, I’m Ember! Pick a language and I’ll help you find a voice.';
 }
 
 for (const [code, name] of Object.entries(languages)) {

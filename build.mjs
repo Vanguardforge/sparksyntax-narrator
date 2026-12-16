@@ -11,7 +11,7 @@ if (manifest.version !== pkg.version) throw new Error('Package and manifest vers
 
 // Explicit allowlist. Developer files, model weights and stale build products never enter the ZIP.
 const files = [
-  'manifest.json', ...Object.values(manifest.icons), 'panel.html', 'panel.css', 'panel.js',
+  'manifest.json', ...Object.values(manifest.icons), 'icons/ember-headphones.png', 'panel.html', 'panel.css', 'panel.js',
   'worker.js', 'narration.mjs', 'offline.mjs', 'speech-worker.js', 'voices.json',
   'phonemes-es.json', 'phonemes-en.json',
 ];
