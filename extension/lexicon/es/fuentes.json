@@ -1,0 +1,368 @@
+{
+ "medicion": "2026-10-10",
+ "total": 1424038676,
+ "fuentes": [
+  {
+   "fuente": "lz_news",
+   "tipo": "prensa",
+   "pais": "",
+   "nombre": "Prensa en español 2006-2024 (Leipzig)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 371613086
+  },
+  {
+   "fuente": "lz_newscrawl",
+   "tipo": "prensa",
+   "pais": "",
+   "nombre": "Prensa recogida de la web (Leipzig)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 131417336
+  },
+  {
+   "fuente": "lzp_ve",
+   "tipo": "web",
+   "pais": "VE",
+   "nombre": "Web de Venezuela (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 61295479
+  },
+  {
+   "fuente": "lzp_uy",
+   "tipo": "web",
+   "pais": "UY",
+   "nombre": "Web de Uruguay (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 59772126
+  },
+  {
+   "fuente": "lz_web",
+   "tipo": "web",
+   "pais": "",
+   "nombre": "Web en español, general (Leipzig)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 56931416
+  },
+  {
+   "fuente": "europarl",
+   "tipo": "parlamento",
+   "pais": "",
+   "nombre": "Parlamento Europeo",
+   "atribucion": "P. Koehn, Europarl; OPUS",
+   "tamano": 51657987
+  },
+  {
+   "fuente": "lzp_co",
+   "tipo": "web",
+   "pais": "CO",
+   "nombre": "Web de Colombia (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 42937433
+  },
+  {
+   "fuente": "lzp_ec",
+   "tipo": "web",
+   "pais": "EC",
+   "nombre": "Web de Ecuador (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 41889376
+  },
+  {
+   "fuente": "wiki",
+   "tipo": "enciclopedia",
+   "pais": "",
+   "nombre": "Wikipedia y otras wikis",
+   "atribucion": "Wikimedia; J. Cañete, The Large Spanish Corpus",
+   "tamano": 41234515
+  },
+  {
+   "fuente": "lzp_ar",
+   "tipo": "web",
+   "pais": "AR",
+   "nombre": "Web de Argentina (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 41075933
+  },
+  {
+   "fuente": "lzp_cr",
+   "tipo": "web",
+   "pais": "CR",
+   "nombre": "Web de Costa Rica (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 39729697
+  },
+  {
+   "fuente": "lzp_pe",
+   "tipo": "web",
+   "pais": "PE",
+   "nombre": "Web de Perú (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 39660937
+  },
+  {
+   "fuente": "lzp_py",
+   "tipo": "web",
+   "pais": "PY",
+   "nombre": "Web de Paraguay (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 39184692
+  },
+  {
+   "fuente": "lzp_pa",
+   "tipo": "web",
+   "pais": "PA",
+   "nombre": "Web de Panamá (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 36620997
+  },
+  {
+   "fuente": "hemero",
+   "tipo": "prensa",
+   "pais": "",
+   "nombre": "Hemeroteca de prensa",
+   "atribucion": "Hemero (Wordkers)",
+   "tamano": 32774973
+  },
+  {
+   "fuente": "globalvoices",
+   "tipo": "prensa",
+   "pais": "",
+   "nombre": "Global Voices",
+   "atribucion": "Global Voices; OPUS (J. Tiedemann)",
+   "tamano": 31525351
+  },
+  {
+   "fuente": "pd_books",
+   "tipo": "libros",
+   "pais": "",
+   "nombre": "Libros de dominio público (OCR)",
+   "atribucion": "PleIAs, Spanish-PD-Books",
+   "tamano": 28592104
+  },
+  {
+   "fuente": "lzp_sv",
+   "tipo": "web",
+   "pais": "SV",
+   "nombre": "Web de El Salvador (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 26383649
+  },
+  {
+   "fuente": "lzp_gt",
+   "tipo": "web",
+   "pais": "GT",
+   "nombre": "Web de Guatemala (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 23814407
+  },
+  {
+   "fuente": "lzp_hn",
+   "tipo": "web",
+   "pais": "HN",
+   "nombre": "Web de Honduras (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 22872265
+  },
+  {
+   "fuente": "lzp_ni",
+   "tipo": "web",
+   "pais": "NI",
+   "nombre": "Web de Nicaragua (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 22499653
+  },
+  {
+   "fuente": "lzp_cu",
+   "tipo": "web",
+   "pais": "CU",
+   "nombre": "Web de Cuba (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 21827050
+  },
+  {
+   "fuente": "lzp_do",
+   "tipo": "web",
+   "pais": "DO",
+   "nombre": "Web de la República Dominicana (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 21804022
+  },
+  {
+   "fuente": "asimov",
+   "tipo": "libros",
+   "pais": "",
+   "nombre": "Novelas de Isaac Asimov (traducción)",
+   "atribucion": "Isaac Asimov, traducciones al español",
+   "tamano": 21468985
+  },
+  {
+   "fuente": "lzp_us",
+   "tipo": "web",
+   "pais": "US",
+   "nombre": "Web de Estados Unidos (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 21361744
+  },
+  {
+   "fuente": "lzp_mx",
+   "tipo": "web",
+   "pais": "MX",
+   "nombre": "Web de México (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 20706968
+  },
+  {
+   "fuente": "opensubtitles",
+   "tipo": "habla",
+   "pais": "",
+   "nombre": "Subtítulos de cine y series",
+   "atribucion": "OpenSubtitles v2018; OPUS (P. Lison, J. Tiedemann)",
+   "tamano": 16783394
+  },
+  {
+   "fuente": "newscommentary",
+   "tipo": "prensa",
+   "pais": "",
+   "nombre": "News Commentary",
+   "atribucion": "News Commentary v11; OPUS (J. Tiedemann)",
+   "tamano": 13599180
+  },
+  {
+   "fuente": "lzp_pr",
+   "tipo": "web",
+   "pais": "PR",
+   "nombre": "Web de Puerto Rico (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 11114218
+  },
+  {
+   "fuente": "tatoeba",
+   "tipo": "frases",
+   "pais": "",
+   "nombre": "Frases de Tatoeba",
+   "atribucion": "Tatoeba (CC BY 2.0 FR)",
+   "tamano": 6656823
+  },
+  {
+   "fuente": "coser",
+   "tipo": "habla",
+   "pais": "ES",
+   "nombre": "Habla rural (COSER)",
+   "atribucion": "Fernández-Ordóñez, Inés (dir.): Corpus oral y sonoro del español rural",
+   "tamano": 6410671
+  },
+  {
+   "fuente": "childes",
+   "tipo": "habla",
+   "pais": "",
+   "nombre": "Habla infantil (CHILDES)",
+   "atribucion": "CHILDES / TalkBank (B. MacWhinney)",
+   "tamano": 5267073
+  },
+  {
+   "fuente": "ted",
+   "tipo": "conferencias",
+   "pais": "",
+   "nombre": "Charlas TED",
+   "atribucion": "TED2013; OPUS",
+   "tamano": 4564642
+  },
+  {
+   "fuente": "muchocine",
+   "tipo": "opinion",
+   "pais": "",
+   "nombre": "Críticas de cine de usuarios",
+   "atribucion": "F. L. Cruz et al., Universidad de Sevilla (muchocine)",
+   "tamano": 3438404
+  },
+  {
+   "fuente": "lzp_ad",
+   "tipo": "web",
+   "pais": "AD",
+   "nombre": "Web de Andorra (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 2650858
+  },
+  {
+   "fuente": "corlec",
+   "tipo": "habla",
+   "pais": "ES",
+   "nombre": "Corpus oral de referencia (CORLEC)",
+   "atribucion": "Laboratorio de Lingüística Informática, UAM",
+   "tamano": 1608979
+  },
+  {
+   "fuente": "bluesky",
+   "tipo": "redes",
+   "pais": "",
+   "nombre": "Mensajes públicos de Bluesky",
+   "atribucion": "Bluesky (mensajes públicos)",
+   "tamano": 803311
+  },
+  {
+   "fuente": "lzp_bo",
+   "tipo": "web",
+   "pais": "BO",
+   "nombre": "Web de Bolivia (todos los años)",
+   "atribucion": "Leipzig Corpora Collection (D. Goldhahn, T. Eckart, U. Quasthoff, LREC 2012)",
+   "tamano": 199084
+  },
+  {
+   "fuente": "rss_mundodeportivo",
+   "tipo": "prensa",
+   "pais": "ES",
+   "nombre": "Mundo Deportivo (titulares RSS)",
+   "atribucion": "Mundo Deportivo",
+   "tamano": 125406
+  },
+  {
+   "fuente": "rss_latercera",
+   "tipo": "prensa",
+   "pais": "CL",
+   "nombre": "La Tercera (titulares RSS)",
+   "atribucion": "La Tercera",
+   "tamano": 62505
+  },
+  {
+   "fuente": "rss_as",
+   "tipo": "prensa",
+   "pais": "ES",
+   "nombre": "AS (titulares RSS)",
+   "atribucion": "AS",
+   "tamano": 36173
+  },
+  {
+   "fuente": "rss_df",
+   "tipo": "prensa",
+   "pais": "CL",
+   "nombre": "Diario Financiero (titulares RSS)",
+   "atribucion": "Diario Financiero",
+   "tamano": 22708
+  },
+  {
+   "fuente": "rss_lacuarta",
+   "tipo": "prensa",
+   "pais": "CL",
+   "nombre": "La Cuarta (titulares RSS)",
+   "atribucion": "La Cuarta",
+   "tamano": 18309
+  },
+  {
+   "fuente": "rss_ole",
+   "tipo": "prensa",
+   "pais": "AR",
+   "nombre": "Olé (titulares RSS)",
+   "atribucion": "Olé",
+   "tamano": 14929
+  },
+  {
+   "fuente": "rss_marca",
+   "tipo": "prensa",
+   "pais": "ES",
+   "nombre": "Marca (titulares RSS)",
+   "atribucion": "Marca",
+   "tamano": 9828
+  }
+ ],
+ "formas": 438060,
+ "lemas": 139518
+}

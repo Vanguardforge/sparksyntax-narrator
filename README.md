@@ -6,6 +6,12 @@ Select a passage, right-click **Narrate with SparkSyntax**, then choose a langua
 
 Narrator is a standalone Chrome extension. No SparkSyntax account, API key or backend is required. Choose English, Spanish, French, German, Italian or Portuguese. Use an installed voice or download one in the panel. Adjust the reading speed and replay the passage, or set both languages to the same one to listen without translation.
 
+## Offline dictionary
+
+Look up a word or a conjugation in either language without downloading a model. Short selections open the dictionary automatically. Highlight a word in either passage or type in the dictionary field to compare meanings and hear the learning-language word. Expand a verb to see forms. With Detect or a same-language pair, the reference language defaults to a supported browser language, then English (Spanish for English learners). Choose an explicit original language to change it. Chrome handles passage translation. If it cannot translate an exact dictionary entry, Narrator can read a single agreed equivalent using an explicitly selected source language. It labels this fallback as a dictionary result.
+
+The checked client files are standalone. To refresh, copy the verified SparkSyntax Lexicon `dist/client` contents to `extension/lexicon` and run the tests and packager. The build verifies the file hashes. See [dictionary credits](extension/lexicon/WORLD_ATTRIBUTION.md).
+
 ## Try it locally
 
 1. Download the extension ZIP from [Releases](https://github.com/Vanguardforge/sparksyntax-narrator/releases) and extract it.

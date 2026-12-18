@@ -6,7 +6,7 @@ SparkSyntax Narrator translates and reads aloud text you choose. It works indepe
 
 ## Text you choose
 
-When you use **Narrate with SparkSyntax**, Chrome gives the extension the selected text. You can also type or paste text into the side panel. The extension uses that text only for language detection, translation, display and speech on your device. It does not scan the rest of the page, record browsing history or send passages, translations or audio to us or to a hosted AI service.
+When you use **Narrate with SparkSyntax**, Chrome gives the extension the selected text. You can also type or paste text into the side panel. The extension uses that text only for language detection, translation, offline dictionary lookup, display and speech on your device. It does not scan the rest of the page, record browsing history or send passages, translations or audio to us or to a hosted AI service.
 
 A selection waiting for the panel to open stays in memory for up to 15 seconds. The panel holds the current passage and translation in memory. Select **Clear**, replace the passage or close the panel to discard it. The extension keeps no reading history.
 

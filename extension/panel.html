@@ -43,6 +43,13 @@
           <button id="stop" disabled>Stop</button>
         </div>
       </section>
+      <section id="dictionary" aria-label="Offline dictionary">
+        <div class="row"><h2><label for="lookup">Dictionary</label></h2><small>Offline</small></div>
+        <input type="search" id="lookup" placeholder="Look up a word or verb form" maxlength="90" autocomplete="off" spellcheck="false">
+        <small>Highlight a word in either passage or type it here.</small>
+        <div id="lookupInfo" role="status"></div>
+        <div id="meanings"></div>
+      </section>
       <div id="missing" hidden>
         <p id="missingText"></p>
         <button class="primary" id="download"></button>
@@ -68,6 +75,7 @@
     </div>
     <footer>
       Translation and speech run on your device.<br>
+      <a href="credits.html" target="_blank">Dictionary credits</a> ·
       <a href="https://github.com/Vanguardforge/sparksyntax-narrator/blob/main/PRIVACY.md" target="_blank" rel="noreferrer">Privacy</a>
       · <a href="https://github.com/Vanguardforge/sparksyntax-narrator/releases" target="_blank" rel="noreferrer">Source &amp; GPLv3</a>
     </footer>

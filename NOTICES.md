@@ -1,4 +1,6 @@
-# SparkSyntax Narrator 0.2.3
+# SparkSyntax Narrator 0.3.0
+
+The bundled dictionary adapts English Wiktionary via Kaikki.org (Tatu Ylönen) and Wiktextract under CC BY-SA 4.0. Spanish forms and frequency data adapt Wordkers by Karb and Sil under CC BY 4.0. See credits.html and the source lists under lexicon/ in the extension.
 
 Copyright © 2026 VanguardForge. This program is free software. You may redistribute or modify it under the GNU General Public License version 3. It is distributed without warranty. See LICENSE in the repository or vendor/LICENSE.txt in the extension.
 

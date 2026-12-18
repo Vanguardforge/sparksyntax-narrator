@@ -4,14 +4,14 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node --test extension/narration.test.mjs tools/voices.test.mjs",
+    "test": "node --test extension/narration.test.mjs tools/voices.test.mjs tools/dictionary.test.mjs",
     "package": "node build.mjs --zip"
   },
   "dependencies": {
     "espeak-phonemizer": "0.1.1",
     "onnxruntime-web": "1.22.0"
   },
-  "version": "0.2.3",
+  "version": "0.3.0",
   "devDependencies": {
     "fflate": "0.8.2"
   },

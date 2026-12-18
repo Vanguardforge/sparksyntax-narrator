@@ -12,9 +12,21 @@ if (manifest.version !== pkg.version) throw new Error('Package and manifest vers
 // Explicit allowlist. Developer files, model weights and stale build products never enter the ZIP.
 const files = [
   'manifest.json', ...Object.values(manifest.icons), 'icons/ember-headphones.png', 'panel.html', 'panel.css', 'panel.js',
+  'dictionary.mjs', 'credits.html', 'lexicon/checksums.json',
   'worker.js', 'narration.mjs', 'offline.mjs', 'speech-worker.js', 'voices.json',
   'phonemes-es.json', 'phonemes-en.json',
 ];
+
+const dictionary = JSON.parse(await readFile(join(ext,'lexicon/checksums.json'),'utf8'));
+for (const path of ['client.mjs','core.json','verbs.json','WORLD_ATTRIBUTION.md','world.lock.json',
+                    'es/ATTRIBUTION.md','es/fuentes.json','es/sources.lock.json','DICTIONARY.md']) {
+  const name = 'lexicon/' + path;
+  const data = (await readFile(join(ext,name),'utf8')).replaceAll('\r\n','\n');
+  if (createHash('sha256').update(data).digest('hex') !== dictionary[path]) {
+    throw new Error('Unexpected dictionary file ' + name);
+  }
+  files.push(name);
+}
 
 async function include(name, source) {
   const output = join(ext, name);

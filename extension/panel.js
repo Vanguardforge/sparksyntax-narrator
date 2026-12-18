@@ -1,3 +1,4 @@
+import { attachDictionary } from './dictionary.mjs';
 import { languages, nativeVoices, chunks, translate } from './narration.mjs';
 
 import { download, hasPack, release, removePack, sayOffline, sizeMB } from './offline.mjs';
@@ -30,6 +31,8 @@ const progress = byId('progress');
 const offlineId = 'sparksyntax-offline';
 const isWindows = navigator.userAgentData?.platform === 'Windows';
 const browserLanguage = navigator.language.split('-')[0];
+const dictionary = attachDictionary({from,to,input,output,browser:browserLanguage,
+  listen: word => { if (!loading) narrate(false,word); }});
 const preferred = localStorage.learning;
 const needsSetup = !Object.hasOwn(languages, preferred);
 let chosen = !needsSetup;
@@ -179,7 +182,10 @@ function finishSetup(listen) {
   byId('reader').hidden = byId('settings').hidden = false;
   status('');
   updateButtons();
-  if (input.value.trim()) narrate();
+  if (input.value.trim()) {
+    if (output.textContent) dictionary.selection();
+    narrate();
+  }
   else if (listen) narrate(true);
 }
 
@@ -188,7 +194,11 @@ function cancel(clearOutput = false) {
   task = null;
   if (playback?.native) chrome.tts.stop();
   playback = null;
-  if (clearOutput) output.textContent = '';
+  if (clearOutput) {
+    output.textContent = '';
+    byId('language').textContent = languages[to.value] || '';
+    dictionary.clear();
+  }
   status('');
   updateButtons();
 }
@@ -216,16 +226,26 @@ function say(part, selected, signal) {
   });
 }
 
-async function narrate(sample = false) {
+async function narrate(sample = false, word = '') {
   cancel();
-  const text = sample ? samples[to.value] : input.value.trim();
+  const text = word || (sample ? samples[to.value] : input.value.trim());
   if (!text) return;
   task = new AbortController();
   const { signal } = task;
   updateButtons();
   try {
-    if (!sample && !output.textContent) {
-      const result = await translate(text, from.value, to.value, signal, status);
+    if (!sample && !word && !output.textContent) {
+      const fallback = dictionary.selection();
+      let result;
+      try {
+        result = await translate(text, from.value, to.value, signal, status);
+      } catch (error) {
+        signal.throwIfAborted();
+        result = await fallback;
+        signal.throwIfAborted();
+        if (!result) throw error;
+        byId('language').textContent = languages[to.value]+' · Dictionary';
+      }
       signal.throwIfAborted();
       if (!result) throw new Error('Chrome returned an empty translation. Try a different selection.');
       output.textContent = result;
@@ -235,12 +255,12 @@ async function narrate(sample = false) {
     signal.throwIfAborted();
     const selected = voices.find(v => v.voiceName === voice.value);
     if (!selected) {
-      status('Translation ready.');
+      status(word ? 'Choose a voice to hear this word.' : 'Translation ready.');
       return;
     }
-    const spoken = sample ? text : output.textContent;
+    const spoken = sample || word ? text : output.textContent;
     const reading = 'Reading in ' + languages[to.value];
-    playback = { sample, native: selected.voiceName !== offlineId };
+    playback = { sample, word, native: selected.voiceName !== offlineId };
     if (selected.voiceName === offlineId) {
       status('Preparing your voice…');
       await sayOffline(spoken, to.value, Number(rate.value), signal, () => status(reading + '…'));
@@ -318,10 +338,10 @@ rate.oninput = () => {
   updateSpeed();
   localStorage.rate = rate.value;
 };
-rate.onchange = () => { if (playback) narrate(playback.sample); };
+rate.onchange = () => { if (playback) narrate(playback.sample, playback.word); };
 input.oninput = () => cancel(true);
 play.onclick = () => {
-  if (!voices.length) output.textContent = '';
+  if (!voices.length) cancel(true);
   narrate();
 };
 stop.onclick = () => { cancel(); status('Stopped.'); };
